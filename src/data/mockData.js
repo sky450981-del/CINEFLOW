@@ -209,11 +209,11 @@ export const MOCK_MOVIES = [
     type: "series",
     title: "CyberPulse: The Animated Series",
     tagline: "Every signal holds a secret.",
-    overview: "Set in Neo-Tokyo 2099, follow rogue synths and netrunners as they uncover corporate conspiracies in 10 action-packed episodes.",
+    overview: "Set in Neo-Tokyo 2099, follow rogue synths and netrunners as they uncover corporate conspiracies in action-packed episodes.",
     rating: 4.9,
     voteCount: 12400,
     releaseYear: 2026,
-    duration: "S1 : E1-10",
+    duration: "S1 : 2 Episodes",
     ageRating: "TV-MA",
     matchScore: 98,
     category: "series",
@@ -221,8 +221,29 @@ export const MOCK_MOVIES = [
     backdropUrl: "https://images.unsplash.com/photo-1578632767115-351597cf2477?q=80&w=1200&auto=format&fit=crop",
     posterUrl: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
     streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    director: "Denis Villeneuve",
     cast: [
       { id: "cs1", name: "Kaelen Voss", character: "Jax Mercer (Voice)", avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400&auto=format&fit=crop" }
+    ],
+    episodes: [
+      {
+        id: "ep-cp1",
+        season: 1,
+        episodeNumber: 1,
+        title: "Initiation Protocol",
+        description: "Rogue synth hunter Jax discovers a hidden binary code inside corporate firewall systems.",
+        durationMinutes: 45,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+      },
+      {
+        id: "ep-cp2",
+        season: 1,
+        episodeNumber: 2,
+        title: "Neon Overdrive",
+        description: "A high-speed pursuit through Neo-Tokyo underground netways reveals enemy synthetics.",
+        durationMinutes: 50,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
     ]
   },
   {
@@ -234,7 +255,7 @@ export const MOCK_MOVIES = [
     rating: 4.8,
     voteCount: 9150,
     releaseYear: 2025,
-    duration: "S1 : E1-8",
+    duration: "S1 : 2 Episodes",
     ageRating: "TV-14",
     matchScore: 95,
     category: "series",
@@ -242,8 +263,115 @@ export const MOCK_MOVIES = [
     backdropUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1200&auto=format&fit=crop",
     posterUrl: "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=800&auto=format&fit=crop",
     streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    director: "Christopher Nolan",
     cast: [
       { id: "cs2", name: "Cillian Murphy", character: "Dr. Pendelton", avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop" }
+    ],
+    episodes: [
+      {
+        id: "ep-qr1",
+        season: 1,
+        episodeNumber: 1,
+        title: "The Singularity Gate",
+        description: "Astrophysicists open a rift to an alternate timeline, uncovering shocking truths.",
+        durationMinutes: 55,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+      },
+      {
+        id: "ep-qr2",
+        season: 1,
+        episodeNumber: 2,
+        title: "Parallel Divergence",
+        description: "The team encounters duplicate versions of themselves across parallel dimensions.",
+        durationMinutes: 52,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      }
+    ]
+  },
+  {
+    id: "s-avatar",
+    type: "series",
+    title: "Avatar: The Last Airbender",
+    tagline: "Water. Earth. Fire. Air.",
+    overview: "A young boy known as the Avatar must master the four elemental powers to save the world, and fight against a ruthless enemy.",
+    rating: 4.9,
+    voteCount: 24500,
+    releaseYear: 2024,
+    duration: "S1 : 2 Episodes",
+    ageRating: "TV-PG",
+    matchScore: 99,
+    category: "series",
+    genres: ["Fantasy", "Action", "Adventure"],
+    backdropUrl: "https://images.unsplash.com/photo-1534447677768-be436bb09401?q=80&w=1200&auto=format&fit=crop",
+    posterUrl: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop",
+    streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    director: "Michael Dante DiMartino",
+    cast: [
+      { id: "ca1", name: "Gordon Cormier", character: "Aang", avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=400&auto=format&fit=crop" },
+      { id: "ca2", name: "Kiawentiio", character: "Katara", avatar: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=400&auto=format&fit=crop" }
+    ],
+    episodes: [
+      {
+        id: "ep-a1",
+        season: 1,
+        episodeNumber: 1,
+        title: "The Boy in the Iceberg",
+        description: "Katara and Sokka discover a young boy frozen inside an iceberg with mysterious airbending powers.",
+        durationMinutes: 60,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+      },
+      {
+        id: "ep-a2",
+        season: 1,
+        episodeNumber: 2,
+        title: "The Avatar Returns",
+        description: "Prince Zuko attacks the Southern Water Tribe searching for the Avatar.",
+        durationMinutes: 48,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+      }
+    ]
+  },
+  {
+    id: "s-bloodsisters",
+    type: "series",
+    title: "Blood Sisters",
+    tagline: "Bound by secret. Hunted by destiny.",
+    overview: "Two best friends are forced to go on the run after a wealthy groom mysteriously disappears on his wedding day.",
+    rating: 4.8,
+    voteCount: 16200,
+    releaseYear: 2025,
+    duration: "S1 : 2 Episodes",
+    ageRating: "TV-MA",
+    matchScore: 96,
+    category: "series",
+    genres: ["Drama", "Thriller", "Crime"],
+    backdropUrl: "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=1200&auto=format&fit=crop",
+    posterUrl: "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop",
+    streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    director: "Biyi Bandele",
+    cast: [
+      { id: "cb1", name: "Ini Dima-Okojie", character: "Sarah", avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400&auto=format&fit=crop" },
+      { id: "cb2", name: "Nancy Isime", character: "Kemi", avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=400&auto=format&fit=crop" }
+    ],
+    episodes: [
+      {
+        id: "ep-bs1",
+        season: 1,
+        episodeNumber: 1,
+        title: "The Wedding Day",
+        description: "A lavish wedding takes a deadly turn when secret tensions erupt between powerful families.",
+        durationMinutes: 58,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        id: "ep-bs2",
+        season: 1,
+        episodeNumber: 2,
+        title: "On the Run",
+        description: "Sarah and Kemi flee Lagos while law enforcement and mercenary hunters close in.",
+        durationMinutes: 52,
+        streamUrl: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+      }
     ]
   }
 ];
